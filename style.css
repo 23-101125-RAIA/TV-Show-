@@ -1,0 +1,132 @@
+:root{
+ --begie:#FBF5DE;
+    --blue:#1C395C;
+    --black:#1F1F1F;
+    --cta:#BB2025;
+    --cta-hover:#A41B1F;
+    --white:#fff;
+}
+a,li{
+    list-style-type: none;
+    text-decoration: none;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 1920px;
+    height:5875px ;
+    position: relative;
+    margin: 0 auto;
+    background-color: var(--blue);
+    background-image: url(img/bk.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.header {
+    width: 1801px;
+    height: 146px;
+    border-radius: 171px;
+    background: var(--begie);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    margin: 46px auto;
+}
+.nav{
+    width: auto;
+    display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 70px;
+}
+
+.nav1{
+    width: auto;
+    display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.nav-links {
+  position: relative;
+  color: var(--black);
+  font-family: Jost;
+  font-size: 24px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+
+.nav-links::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 10px;
+  border-bottom: 5px solid var(--cta);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+
+.nav-links:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+
+.nav-links::after {
+  transition: transform 0.4s ease;
+}
+.nav-links:not(:hover)::after {
+  transform: scaleX(0);
+  transform-origin: right;
+}
+.search-icon,
+.volume-icon {
+  filter: none;
+  transition: filter 0.3s ease;
+}
+
+.search-icon:hover,
+.volume-icon:hover {
+  filter: brightness(0) saturate(100%) invert(18%) sepia(55%) saturate(5092%) hue-rotate(349deg) brightness(96%) contrast(85%);
+}
+.volume-icon{ width: 98px; height: 58px; background-image: url(img/vol.png); background-repeat: no-repeat; background-position: center; } .volume-icon:hover{ background-image: url(img/voll.png);}
+.search-icon{ width: 42px; height: 42px; }
+.cta {
+  width: 179px;
+  height: 52px;
+  border-radius: 49px;
+  background: var(--cta);
+  box-shadow: 0 9px 4px 0 var(--black);
+  color: var(--white);
+  font-family: Jost;
+  font-size: 24px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transform-style: preserve-3d;
+}
+
+.cta:hover {
+  transform: translateY(-6px) scale(1.05) rotateX(8deg);
+  box-shadow: 0 16px 10px -4px rgba(0,0,0,0.45);
+}
+
+.cta:active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: 0 5px 3px rgba(0,0,0,0.35);
+}
+
