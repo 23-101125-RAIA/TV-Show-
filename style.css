@@ -25,6 +25,7 @@ body{
     background-image: url(img/bk.png);
     background-repeat: no-repeat;
     background-position: center;
+    overflow-x: hidden;
 }
 .header {
     width: 1801px;
@@ -115,18 +116,21 @@ align-items: center;
   display: flex;
   align-items: center;
   justify-content: center;
-
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-  transform-style: preserve-3d;
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+    box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+  transition: 0.25s ease;
+  position: relative;
 }
 
 .cta:hover {
-  transform: translateY(-6px) scale(1.05) rotateX(8deg);
-  box-shadow: 0 16px 10px -4px rgba(0,0,0,0.45);
+  transform: translate(-4px, -4px);
+  box-shadow: 0 0 0 4px var(--black), 10px 10px 0 0 var(--black);
 }
 
 .cta:active {
-  transform: translateY(2px) scale(0.98);
-  box-shadow: 0 5px 3px rgba(0,0,0,0.35);
+  transform: translate(0, 0);
+  box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
 }
 
