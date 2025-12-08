@@ -609,3 +609,26 @@ width: 343px;
 .right-img {
   right: 30px;
 }
+footer{
+  width: 1301px;
+height: 227px;
+border-radius: 50px 0;
+background: var(--cta-hover);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 100px;
+}
+.footer-logo{
+  width: 311px;
+height: 76px;
+aspect-ratio: 311/76;
+}
+.footer-text{
+  color: var(--white);
+font-family: Jost;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
