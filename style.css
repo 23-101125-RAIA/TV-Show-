@@ -138,7 +138,7 @@ align-items: center;
   height: 52px;
   border-radius: 49px;
   background: var(--cta);
-  box-shadow: 0 9px 4px 0 var(--black);
+  box-shadow: 0 9px 1px 0 var(--black);
   color: var(--white);
   font-family: Jost;
   font-size: 24px;
@@ -149,19 +149,19 @@ align-items: center;
   transition: 0.3s ease;
   position: relative;
   overflow: hidden;
-    box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+    box-shadow: 0 0 0 3px var(--black), 6px 6px 0 0 var(--black);
   transition: 0.25s ease;
   position: relative;
 }
 
 .cta:hover {
   transform: translate(-4px, -4px);
-  box-shadow: 0 0 0 4px var(--black), 10px 10px 0 0 var(--black);
+  box-shadow: 0 0 0 3px var(--black), 10px 10px 0 0 var(--black);
 }
 
 .cta:active {
   transform: translate(0, 0);
-  box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+  box-shadow: 0 0 0 3px var(--black), 6px 6px 0 0 var(--black);
 }
 
 .logo{
@@ -274,7 +274,7 @@ font-weight: 600;
 
 .section3 {
   width: 1920px;
-  height: 1560px;
+  height: 1360px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -445,69 +445,85 @@ width: 343px;
   font-weight: 600;
 }
 
-.section5{
+.section5 {
     width: 1920px;
-height: 1250px;
-display: flex;
-justify-content: center;
-align-items: center;
-flex-direction: column;
+    height: 1250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
-.section5-title{
-  color: var(--white);
 
-font-family: "Luckiest Guy";
-font-size: 60px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
+.section5-title {
+    color: var(--white);
+    font-family: "Luckiest Guy";
+    font-size: 60px;
+    font-weight: 400;
 }
-.section5-div{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: -30px;
+
+.section5-div {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 360px;
+    width: 1000px;
+        height: 820px;
 }
-.section5-img{
-  width: 368px;
-height: 574px;
+
+.section5-img {
+    width:400px;
+
+    margin-top: 60px;
 }
-.section5-card{
- width: 428px;
-height: 725px; 
-border-radius: 27px;
-background: var(--cta-hover);
+
+.section5-card {
+  position: absolute;
+    width: 428px;
+    height: 725px;
+    border-radius: 27px;
+    background: var(--cta-hover);
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
+
+.section5-text {
+    color: var(--white);
+    font-family: Jost;
+    font-size: 26px;
+    line-height: 1.4;
+}
+
 
 .ctaa {
-  width: 179px;
-  height: 52px;
-  border-radius: 49px;
-  background: var(--begie);
-  box-shadow: 0 9px 4px 0 var(--black);
-  color: var(--cta);
-  font-family: Jost;
-  font-size: 24px;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: 0.3s ease;
-  position: relative;
-  overflow: hidden;
-    box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
-  transition: 0.25s ease;
-  position: relative;
+    width: 179px;
+    height: 52px;
+    border-radius: 49px;
+    background: var(--begie);
+    color: var(--cta);
+    font-family: Jost;
+    font-size: 24px;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 0 0 1px var(--black), 6px 6px 0 0 var(--black);
+    transition: 0.25s ease;
 }
 
 .ctaa:hover {
-  transform: translate(-4px, -4px);
-  box-shadow: 0 0 0 4px var(--black), 10px 10px 0 0 var(--black);
+    transform: translate(-4px, -4px);
+    box-shadow: 0 0 0 1px var(--black), 10px 10px 0 0 var(--black);
 }
 
 .ctaa:active {
-  transform: translate(0, 0);
-  box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+    transform: translate(0, 0);
+    box-shadow: 0 0 0 1px var(--black), 6px 6px 0 0 var(--black);
 }
+
 
 

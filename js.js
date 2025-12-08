@@ -123,5 +123,10 @@ for (let i = 0; i < Section4Cards.length; i++) {
     </div>
   `;
 }
+document.getElementById("section5-title").innerHTML ="WHAT IS THIS TV SHOW?";
+
+document.getElementById("section5-text").innerHTML = "Cuphead is an action-packed animated series inspired by classic 1930s cartoons. The show follows Cuphead and his brother Mugman as they travel across Inkwell Isle, facing off against mischievous bosses, magical challenges, and wild adventures at every turn. With hand-drawn animation, vibrant colors, and jazzy tunes, Cuphead combines humor, courage, and thrilling action in a timeless cartoon world that’s fun for viewers of all ages.";
+
+document.getElementById("section5-btn").innerHTML = "Read More";
 
 
