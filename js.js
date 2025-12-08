@@ -6,4 +6,9 @@ document.getElementById("cta").innerHTML = "Join Us" ;
 document.getElementById("section1-text").innerHTML = "Step into the colorful, high-energy world of Cuphead, where classic 1930s cartoons come to life with hand-drawn animation" ;
 
 document.getElementById("section2-div").innerHTML = "Don’t Deal With The Devil" ;
-document.getElementById("section2-title").innerHTML = "GET IT NOW ON:" ;
+document.getElementById("section2-title").innerHTML = "GET IT <br> NOW ON:" ;
+document.getElementById("section2-btn").innerHTML = "Mugman" ;
+document.getElementById("section2-btn1").innerHTML = "Mugman" ;
+document.getElementById("section2-btn2").innerHTML = "Mugman" ;
+document.getElementById("section2-btn3").innerHTML = "Mugman" ;
+document.getElementById("section2-btn4").innerHTML = "Mugman" ;
