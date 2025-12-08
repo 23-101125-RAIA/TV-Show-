@@ -137,6 +137,7 @@ document.getElementById("section6-title").innerHTML = "JOIN OUR COMMUNITY!";
 
 
 document.getElementById("section6-text").innerHTML = "Be one of the first people to hop in!";
+document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
 
 
 
