@@ -798,3 +798,98 @@ font-style: normal;
 font-weight: 400;
 line-height: normal;
 }
+
+/* charecter page */
+.section7{
+ width: 1920px;
+    height: auto;
+    
+    margin: 0 auto;
+    padding: 0 100px;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+.section7-rec1{
+  width: 535px;
+height: 329px;
+border-radius: 27px;
+background: var(--navy);
+}
+.section7-rec2{
+width: 535px;
+height: 176px;
+border-radius: 27px;
+background: var(--navy);
+}
+.section7-rec3{
+width: 497px;
+height: 546px;
+border-radius: 27px;
+background: var(--navy);
+}
+.section7-rec4{
+width: 497px;
+height: 433px;
+border-radius: 27px;
+background: var(--navy);
+}
+.section7-logo{
+width: 469px;
+height: 114px;
+aspect-ratio: 469/114;
+}
+.section7-redbox{
+width: 469px;
+height: 114px;
+aspect-ratio: 469/114;
+border-radius: 21px;
+border: 1px solid var(--black);
+background: var(--cta);
+width: auto;
+height: 61px;
+padding: 30px;
+color:  var(--white);
+font-family: "Germania One";
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.section7-text{
+color: var(--white);
+font-family: Jost;
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+.section7-title{
+color: var(--cta);
+font-family: "Luckiest Guy";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.section7-star{
+width: 200px;
+height: auto;
+}
+.section7-ghost{
+width: 187px;
+height: 187px;
+aspect-ratio: 1/1;
+}
+.section7-charter{
+width: 317px;
+height: 468px;
+aspect-ratio: 317/468;
+}
+
+
+
+
