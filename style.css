@@ -1,15 +1,40 @@
 :root{
  --begie:#FBF5DE;
     --blue:#1C395C;
+    --lblue:#3D74B6;
     --black:#1F1F1F;
     --cta:#BB2025;
     --cta-hover:#A41B1F;
     --white:#fff;
+    --navy:#0e1c2e;
 }
 a,li{
     list-style-type: none;
     text-decoration: none;
 }
+
+::-webkit-scrollbar {
+  width: 12px; 
+}
+
+
+::-webkit-scrollbar-track {
+  background-color: var(--navy);
+  border-radius: 10px; /
+}
+
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--cta-hover);
+  border-radius: 10px;
+  border: 2px solid var(--black); 
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--cta); 
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -37,6 +62,9 @@ body{
     align-items: center;
     padding: 0 100px;
     margin: 46px auto;
+    position: fixed;
+    z-index: 999;
+        left: 60px;
 }
 .nav{
     width: auto;
@@ -132,5 +160,100 @@ align-items: center;
 .cta:active {
   transform: translate(0, 0);
   box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+}
+
+.logo{
+    width: 180px;
+    height: auto;
+}
+.section1{
+    width: 1920px;
+    height: 2290px;
+        background-image: url(img/star.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    display: flex;
+ 
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 300px;
+    gap: 40px;
+}
+.hero{
+width: 1290.783px;
+height: 313.822px;
+aspect-ratio: 1290.78/313.82;
+}
+
+.section1-text{
+    color: var(--white);
+width: 578px;
+font-family: Jost;
+font-size: 24px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+.section2{
+    position: relative;
+    top: -1370px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0 100px;
+    margin: 0 auto;
+    background-color: var(--begie);
+width: 1652.508px;
+height: 688.545px;
+border-radius:27px;
+}
+.section2-div{
+  color: var(--white);
+font-family: "Germania One";
+font-size: 55.084px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: auto;
+height: 59px;
+border-radius: 32.132px;
+
+background: var(--lblue);
+position: relative;
+top: -50px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 40px;
+}
+.section2-title{
+  color: var(--cta-hover);
+font-family: "Luckiest Guy";
+font-size: 91.806px;
+font-style: normal;
+font-weight: 400;
+line-height: 120.878px; 
+}
+.section2-btn-div{
+  width: auto;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+.section2-btn{
+  width: 291.142px;
+height: 90.276px;
+border-radius: 74.975px;
+border: 4.59px dashed var(--cta-hover);;
+background: var(--begie);
+box-shadow: 0 13.771px 6.12px 0 var(--black);
+color: var(--cta-hover);
+
+font-family: Jost;
+font-size: 36.722px;
+font-style: normal;
+font-weight: 600;
+line-height: 120.878px; /* 329.167% */
 }
 

@@ -3,3 +3,7 @@ document.getElementById("navlink2").innerHTML = "Characters" ;
 document.getElementById("navlink3").innerHTML = "Episodes" ;
 document.getElementById("navlink4").innerHTML = "Merch" ;
 document.getElementById("cta").innerHTML = "Join Us" ;
+document.getElementById("section1-text").innerHTML = "Step into the colorful, high-energy world of Cuphead, where classic 1930s cartoons come to life with hand-drawn animation" ;
+
+document.getElementById("section2-div").innerHTML = "Don’t Deal With The Devil" ;
+document.getElementById("section2-title").innerHTML = "GET IT NOW ON:" ;
