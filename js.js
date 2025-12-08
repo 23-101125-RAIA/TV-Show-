@@ -35,30 +35,93 @@ let Section3Characters = [
 
 let wrapper = document.getElementById("section3-wrapper");
 
-Section3Characters.forEach(char => {
-  let card = document.createElement("div");
-  card.className = "section3-rec";
+for (let i = 0; i < Section3Characters.length; i++) {
 
+  let char = Section3Characters[i];
 
-  let img = document.createElement("img");
-
+  let imageSource = "";
+  let imageClass = "";
 
   if (char.img) {
-    img.src = char.img;
-    img.className = "section3-charecter";
-  } else if (char.img1) {
-    img.src = char.img1;
-    img.className = "section3-charecter1";
+    imageSource = char.img;
+    imageClass = "section3-charecter";
   }
 
+  if (char.img1) {
+    imageSource = char.img1;
+    imageClass = "section3-charecter1";
+  }
 
-  let title = document.createElement("p");
-  title.className = char.className;
-  title.textContent = char.name;
+  wrapper.innerHTML += `
+    <div class="section3-rec" id="section3-rec${i+1}">
+        <img 
+            src="${imageSource}" 
+            class="${imageClass}" 
+            id="section3-img${i+1}"
+        >
 
-  card.appendChild(img);
-  card.appendChild(title);
+        <p class="${char.className}" id="section3-text${i+1}">
+           ${char.name}
+        </p>
+    </div>
+  `;
+}
 
-  wrapper.appendChild(card);
-});
+
+
+document.getElementById("section4-text").innerHTML = "This Year";
+document.getElementById("section4-title").innerHTML = "TOP EPISODES !";
+
+document.getElementById("section4-text1").innerHTML =
+  "Relive the most exciting and memorable adventures from Cuphead’s world! These episodes are packed with daring stunts, hilarious moments.";
+
+
+
+let Section4Cards = [
+  {
+    img: "img/c1.png",
+    text: `
+      <b>Episode:</b> 1<br>
+      <b>Title:</b> <i>Cuphead’s Big Gamble</i><br>
+      Cuphead and Mugman make their first fateful bet with the Devil, setting off a whirlwind of magical challenges and quirky bosses.
+    `
+  },
+  {
+    img: "img/c2.png",
+    text: `
+      <b>Episode:</b> 3<br>
+      <b>Title:</b> <i>A Mugman Misadventure</i><br>
+      Mugman finds himself in a tricky situation while Cuphead faces off against a mischievous forest boss — teamwork is put to the test!
+    `
+  },
+  {
+    img: "img/c3.png",
+    text: `
+      <b>Episode:</b> 5<br>
+      <b>Title:</b> <i>The Devil’s Casino</i><br>
+      The brothers take on the Devil himself in a high-stakes showdown full of magic, music, and daring cartoon action.
+    `
+  }
+];
+
+
+
+
+for (let i = 0; i < Section4Cards.length; i++) {
+
+  document.getElementById("section4-cards-container").innerHTML += 
+  `
+    <div class="section4-card" id="section4-card${i+1}">
+        <img src="${Section4Cards[i].img}" 
+             class="section4-card-img" 
+             id="section4-card-img${i+1}">
+             
+        <p class="section4-card-text" 
+           id="section4-card-text${i+1}">
+           ${Section4Cards[i].text}
+        </p>
+    </div>
+  `;
+}
+
 

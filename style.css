@@ -274,7 +274,7 @@ font-weight: 600;
 
 .section3 {
   width: 1920px;
-  height: auto;
+  height: 1560px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -294,14 +294,14 @@ font-weight: 600;
 }
 
 .section3-title {
-  position: absolute;
-  top: 250px;
-  z-index: -1;
-  color: var(--white);
-  font-family: "Luckiest Guy";
-  font-size: 80px;
-  font-weight: 400;
-  line-height: 111px;
+    position: absolute;
+    top: 420px;
+    z-index: -1;
+    color: var(--white);
+    font-family: "Luckiest Guy";
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 111px;
 }
 
 .section3-wrapper {
@@ -352,75 +352,97 @@ font-weight: 600;
 .section3-text  { color: var(--lblue); }
 .section3-text1 { color: var(--cta-hover); }
 .section3-text2 { color: var(--black); }
-
-.section4{
+.section4 {
   width: 1920px;
-height: 1250px;
-display: flex;
-justify-content: center;
-align-items: center;
-flex-direction: column;
+  height: 1410px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: var(--navy);
+  position: relative;
+  z-index: -2;
+  padding: 60px;
 }
-.section4-text{
+
+.section4-text {
   color: var(--lblue);
+  font-family: Jost;
+  font-size: 30px;
+  font-weight: 800;
+   position: relative;
+    top: 100px;
+    align-self: flex-start;
+        left: 364px;
+}
 
-font-family: Jost;
-font-size: 30px;
-font-style: normal;
-font-weight: 800;
-line-height: normal;
+.section4-title {
+    z-index: -1;
+    color: var(--white);
+    font-family: "Luckiest Guy";
+    font-size: 161px;
+    position: relative;
+    top: 90px;
 }
-.section4-title{
- color: var(--white);
-font-family: "Luckiest Guy";
-font-size: 161.612px;
-font-style: normal;
-font-weight: 400;
-line-height: normal; 
-}
-.section4-img{
-  width: 856.771px;
-height: 370.394px;
-aspect-ratio: 856.77/370.39;
-}
-.section4-div{
-  width: 1080px;
-height: 746px;
-border-radius: 27px;
-background: var(--cta-hover);
-display: flex;
-justify-content: center;
-align-items: center;
-flex-direction: column;
-}
-.section4-text1{
-color: var(--white);
-text-align: center;
-width: 830px;
-font-family: Jost;
-font-size: 24px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;
-}
-.section4-card{
-  width: 303px;
-height: 398px;
-border-radius: 27px;
-background: var(--begie);
-}
-.section4-card-img{
-  width: 255px;
-height: 149px;
-}
-.section4-card-text{
- color: var(--black);
 
-font-family: Jost;
-font-size: 18px;
-font-style: normal;
-font-weight: 700;
-line-height: normal; 
+.section4-img {
+  width: 1060px;
+
+}
+
+.section4-div {
+    width: 1650px;
+    height: 800px;
+    border-radius: 27px;
+    background: var(--cta-hover);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 40px;
+    position: relative;
+    top: -178px;
+    z-index: -1;
+    padding: 200px 60px;
+}
+
+.section4-text1 {
+  color: var(--white);
+  width: 830px;
+  text-align: center;
+  font-family: Jost;
+  font-size: 24px;
+}
+
+.section4-cards-container {
+  width: 1920px;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.section4-card {
+width: 343px;
+    height: 418px;
+  border-radius: 27px;
+  background: var(--begie);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.section4-card-img {
+  width: 305px;
+
+  border-radius: 10px;
+}
+
+.section4-card-text {
+  margin-top: 20px;
+  color: var(--black);
+  font-family: Jost;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .section5{
