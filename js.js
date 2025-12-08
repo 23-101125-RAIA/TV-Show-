@@ -130,5 +130,19 @@ document.getElementById("section6-title").innerHTML = "Still Didn’t  Join Us?"
 document.getElementById("section6-text").innerHTML = "Don’t miss out — jump in <br> before it’s too late!";
 document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
 
+let images = [
+    'img/cuphead1.png', 
+    'img/cuphead2.png',
+    'img/cuphead3.png'
+  ];
+
+  let imgElement = document.getElementById('section2-img');
+
+  let randomIndex = Math.floor(Math.random() * images.length);
+
+  imgElement.src = images[randomIndex];
+
+
+
 
 

@@ -250,10 +250,10 @@ font-family: "Luckiest Guy";
     width: 290px;
     height: 80.276px;
 border-radius: 74.975px;
-border: 4.59px dashed var(--cta-hover);;
-background: var(--begie);
+border: 4.59px solid var(--cta-hover);;
+background: var(--cta-hover);
 box-shadow: 0 13.771px 6.12px 0 var(--black);
-color: var(--cta-hover);
+color: var(--white);
 display: flex;
 justify-content: center;
 align-items: center;
@@ -261,7 +261,20 @@ font-family: Jost;
 font-size: 24px;
 font-style: normal;
 font-weight: 600;
+  overflow: hidden;
+    box-shadow: 0 0 0 3px var(--black), 6px 6px 0 0 var(--black);
+  transition: 0.25s ease;
+  position: relative;
+}
 
+.section2-btn:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 0 0 0 3px var(--black), 10px 10px 0 0 var(--black);
+}
+
+.section2-btn:active {
+  transform: translate(0, 0);
+  box-shadow: 0 0 0 3px var(--black), 6px 6px 0 0 var(--black);
 }
 .section2-img{
     width: 772px;
@@ -285,12 +298,53 @@ font-weight: 600;
 }
 
 .section3-img {
-     width: 357px;
+     width: 377px;
     height: auto;
     aspect-ratio: 119 / 179;
     position: relative;
     left: 30px;
  
+    transform-origin: top center; 
+    animation: hand-motion 6s ease-in-out infinite;
+}
+
+@keyframes hand-motion {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    10% {
+        transform: translateY(10px) rotate(0deg);
+    }
+    20% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    30% {
+        transform: translateY(10px) rotate(0deg);
+    }
+    40% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(0px) rotate(3deg); 
+    }
+    55% {
+        transform: translateY(-5px) rotate(-3deg); 
+    }
+    60% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    70% {
+        transform: translateY(10px) rotate(0deg);
+    }
+    80% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    90% {
+        transform: translateY(10px) rotate(0deg);
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
 }
 
 .section3-title {
@@ -317,14 +371,16 @@ font-weight: 600;
 
 .section3-rec {
   width: 438px;
-  height: 700px;
-  border-radius: 220px;
+  height: 680px;
+  border-radius: 50px;
   background: var(--begie);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
   padding-top: 150px;
+border: 7px dashed var(--cta);
+    box-shadow: 0 0 0 0 var(--black), 13px 13px 0 0 var(--black);
 }
 
 .section3-charecter {
@@ -334,7 +390,7 @@ font-weight: 600;
 }
 
 .section3-charecter1 {
-  width: 245px;
+  width: 243px;
   height: 334.507px;
   aspect-ratio: 310/328.51;
 }
