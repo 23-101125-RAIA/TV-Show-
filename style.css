@@ -413,23 +413,61 @@ font-weight: 600;
   font-family: Jost;
   font-size: 24px;
 }
-
 .section4-cards-container {
-  width: 1920px;
-  margin-top: 40px;
-  display: flex;
-  justify-content: center;
-  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  position: relative;
+  height: 450px; 
 }
 
 .section4-card {
-width: 343px;
-    height: 418px;
+  width: 343px;
+  height: 418px;
   border-radius: 27px;
   background: var(--begie);
   padding: 20px;
   box-sizing: border-box;
+  position: absolute; 
+  top: 0;
+  margin: 0 20px ;
 }
+
+.section4-card1 {
+  animation: card1Swap 9s infinite ease-in-out;
+}
+.section4-card2 {
+  animation: card2Swap 9s infinite ease-in-out;
+}
+.section4-card3 {
+  animation: card3Swap 9s infinite ease-in-out;
+}
+@keyframes card1Swap {
+  0%, 20%    { left: calc(50% - 513px); }
+  21%, 40%   { left: calc(50% + 171px); }
+  41%, 60%   { left: calc(50% - 171px); }
+  61%, 80%   { left: calc(50% - 513px); }
+  81%, 100%  { left: calc(50% - 513px); }
+}
+
+@keyframes card2Swap {
+  0%, 20%    { left: calc(50% - 171px); }
+  21%, 40%   { left: calc(50% - 513px); }
+  41%, 60%   { left: calc(50% + 171px); }
+  61%, 80%   { left: calc(50% - 171px); }
+  81%, 100%  { left: calc(50% - 171px); }
+}
+
+@keyframes card3Swap {
+  0%, 20%    { left: calc(50% + 171px); }
+  21%, 40%   { left: calc(50% - 171px); }
+  41%, 60%   { left: calc(50% - 513px); }
+  61%, 80%   { left: calc(50% + 171px); }
+  81%, 100%  { left: calc(50% + 171px); }
+}
+
+
+
 
 .section4-card-img {
   width: 305px;
@@ -481,6 +519,42 @@ width: 343px;
 
     margin-top: 60px;
 }
+.section5-img {
+  animation: tiltLeftImage 3s ease-in-out infinite;
+  transform-origin: center;
+  z-index: -1;
+}
+
+.section5-img1 {
+  animation: tiltRightImage 3s ease-in-out infinite;
+  transform-origin: center;
+  z-index: -1;
+}
+
+@keyframes tiltLeftImage {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  50% {
+    transform: rotateZ(4deg);
+  }
+  100% {
+    transform: rotateZ(0deg);
+  }
+}
+
+@keyframes tiltRightImage {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  50% {
+    transform: rotateZ(-4deg);
+  }
+  100% {
+    transform: rotateZ(0deg);
+  }
+}
+
 
 .section5-card {
   position: absolute;

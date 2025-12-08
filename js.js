@@ -75,8 +75,6 @@ document.getElementById("section4-title").innerHTML = "TOP EPISODES !";
 document.getElementById("section4-text1").innerHTML =
   "Relive the most exciting and memorable adventures from Cuphead’s world! These episodes are packed with daring stunts, hilarious moments.";
 
-
-
 let Section4Cards = [
   {
     img: "img/c1.png",
@@ -104,20 +102,13 @@ let Section4Cards = [
   }
 ];
 
-
-
-
 for (let i = 0; i < Section4Cards.length; i++) {
-
   document.getElementById("section4-cards-container").innerHTML += 
   `
-    <div class="section4-card" id="section4-card${i+1}">
+    <div class="section4-card section4-card${i+1}">
         <img src="${Section4Cards[i].img}" 
-             class="section4-card-img" 
-             id="section4-card-img${i+1}">
-             
-        <p class="section4-card-text" 
-           id="section4-card-text${i+1}">
+             class="section4-card-img">
+        <p class="section4-card-text">
            ${Section4Cards[i].text}
         </p>
     </div>
