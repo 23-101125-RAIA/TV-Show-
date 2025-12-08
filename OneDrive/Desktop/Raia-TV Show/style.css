@@ -1,6 +1,7 @@
 :root{
  --begie:#FBF5DE;
     --blue:#1C395C;
+    --lblue:#3D74B6;
     --black:#1F1F1F;
     --cta:#BB2025;
     --cta-hover:#A41B1F;
@@ -63,6 +64,7 @@ body{
     margin: 46px auto;
     position: fixed;
     z-index: 999;
+        left: 60px;
 }
 .nav{
     width: auto;
@@ -194,7 +196,7 @@ line-height: normal;
 }
 .section2{
     position: relative;
-    top: -300px;
+    top: -1370px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -202,5 +204,56 @@ line-height: normal;
     padding: 0 100px;
     margin: 0 auto;
     background-color: var(--begie);
+width: 1652.508px;
+height: 688.545px;
+border-radius:27px;
+}
+.section2-div{
+  color: var(--white);
+font-family: "Germania One";
+font-size: 55.084px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: auto;
+height: 59px;
+border-radius: 32.132px;
+
+background: var(--lblue);
+position: relative;
+top: -50px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 40px;
+}
+.section2-title{
+  color: var(--cta-hover);
+font-family: "Luckiest Guy";
+font-size: 91.806px;
+font-style: normal;
+font-weight: 400;
+line-height: 120.878px; 
+}
+.section2-btn-div{
+  width: auto;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+.section2-btn{
+  width: 291.142px;
+height: 90.276px;
+border-radius: 74.975px;
+border: 4.59px dashed var(--cta-hover);;
+background: var(--begie);
+box-shadow: 0 13.771px 6.12px 0 var(--black);
+color: var(--cta-hover);
+
+font-family: Jost;
+font-size: 36.722px;
+font-style: normal;
+font-weight: 600;
+line-height: 120.878px; /* 329.167% */
 }
 
