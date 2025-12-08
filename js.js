@@ -133,10 +133,10 @@ document.getElementById("section5-btn").innerHTML = "Read More";
 document.getElementById("cta1").innerHTML = "Join Now";
 
 
-document.getElementById("section6-title").innerHTML = "JOIN OUR COMMUNITY!";
+document.getElementById("section6-title").innerHTML = "Still Didn’t  Join Us?";
 
 
-document.getElementById("section6-text").innerHTML = "Be one of the first people to hop in!";
+document.getElementById("section6-text").innerHTML = "Don’t miss out — jump in <br> before it’s too late!";
 document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
 
 

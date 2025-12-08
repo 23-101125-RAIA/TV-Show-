@@ -476,6 +476,11 @@ width: 343px;
 
     margin-top: 60px;
 }
+.section5-img1 {
+    width:400px;
+
+    margin-top: 60px;
+}
 
 .section5-card {
   position: absolute;
@@ -600,16 +605,45 @@ width: 343px;
   height: 299px;
   position: absolute;
   top: 50%;
-  transform: translateY(-50%);
 }
+
+.left-img, 
+.right-img {
+  position: absolute;
+  animation: radiate 2.2s ease-in-out infinite;
+}
+
+
+@keyframes radiate {
+  0% {
+    filter: drop-shadow(0 0 0px rgba(0, 174, 255, 0.6));
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(0, 174, 255, 0.9));
+ 
+    opacity: 1;
+  }
+  100% {
+    filter: drop-shadow(0 0 0px rgba(0, 174, 255, 0.6));
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
 
 .left-img {
   left: 30px;
+  top: 170px;
 }
 
 .right-img {
   right: 30px;
+  top: 170px;
 }
+
+
 footer{
   width: 1920px;
 height: 227px;
