@@ -7,8 +7,8 @@ document.getElementById("section1-text").innerHTML = "Step into the colorful, hi
 
 document.getElementById("section2-div").innerHTML = "Don’t Deal With The Devil" ;
 document.getElementById("section2-title").innerHTML = "GET IT <br> NOW ON:" ;
-document.getElementById("section2-btn").innerHTML = "Mugman" ;
 document.getElementById("section2-btn1").innerHTML = "Mugman" ;
-document.getElementById("section2-btn2").innerHTML = "Mugman" ;
-document.getElementById("section2-btn3").innerHTML = "Mugman" ;
-document.getElementById("section2-btn4").innerHTML = "Mugman" ;
+document.getElementById("section2-btn2").innerHTML = "Inkwell Isle" ;
+document.getElementById("section2-btn3").innerHTML = "Bosses" ;
+document.getElementById("section2-btn4").innerHTML = "Magic Items" ;
+document.getElementById("section2-btn5").innerHTML = "The Devil" ;
