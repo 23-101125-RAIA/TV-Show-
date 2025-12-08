@@ -130,3 +130,13 @@ document.getElementById("section5-text").innerHTML = "Cuphead is an action-packe
 document.getElementById("section5-btn").innerHTML = "Read More";
 
 
+document.getElementById("cta1").innerHTML = "Join Now";
+
+
+document.getElementById("section6-title").innerHTML = "JOIN OUR COMMUNITY!";
+
+
+document.getElementById("section6-text").innerHTML = "Be one of the first people to hop in!";
+
+
+
