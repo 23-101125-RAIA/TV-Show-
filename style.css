@@ -285,10 +285,11 @@ font-weight: 600;
 }
 
 .section3-img {
-  width: 357px;
-  height: 537px;
-  aspect-ratio: 119/179;
-  position: relative;
+     width: 357px;
+    height: auto;
+    aspect-ratio: 119 / 179;
+    position: relative;
+    left: 30px;
  
 }
 
@@ -351,6 +352,77 @@ font-weight: 600;
 .section3-text  { color: var(--lblue); }
 .section3-text1 { color: var(--cta-hover); }
 .section3-text2 { color: var(--black); }
+
+.section4{
+  width: 1920px;
+height: 1250px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.section4-text{
+  color: var(--lblue);
+
+font-family: Jost;
+font-size: 30px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+}
+.section4-title{
+ color: var(--white);
+font-family: "Luckiest Guy";
+font-size: 161.612px;
+font-style: normal;
+font-weight: 400;
+line-height: normal; 
+}
+.section4-img{
+  width: 856.771px;
+height: 370.394px;
+aspect-ratio: 856.77/370.39;
+}
+.section4-div{
+  width: 1080px;
+height: 746px;
+border-radius: 27px;
+background: var(--cta-hover);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.section4-text1{
+color: #FFF;
+text-align: center;
+width: 830px;
+font-family: Jost;
+font-size: 24px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+.section4-card{
+  width: 303px;
+height: 398px;
+border-radius: 27px;
+background: var(--begie);
+}
+.section4-card-img{
+  width: 255px;
+height: 149px;
+}
+.section4-card-text{
+ color: var(--black);
+
+font-family: Jost;
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: normal; 
+}
+
 
 
 
