@@ -394,7 +394,7 @@ align-items: center;
 flex-direction: column;
 }
 .section4-text1{
-color: #FFF;
+color: var(--white);
 text-align: center;
 width: 830px;
 font-family: Jost;
@@ -423,6 +423,69 @@ font-weight: 700;
 line-height: normal; 
 }
 
+.section5{
+    width: 1920px;
+height: 1250px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.section5-title{
+  color: var(--white);
 
+font-family: "Luckiest Guy";
+font-size: 60px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.section5-div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: -30px;
+}
+.section5-img{
+  width: 368px;
+height: 574px;
+}
+.section5-card{
+ width: 428px;
+height: 725px; 
+border-radius: 27px;
+background: var(--cta-hover);
+}
+
+.ctaa {
+  width: 179px;
+  height: 52px;
+  border-radius: 49px;
+  background: var(--begie);
+  box-shadow: 0 9px 4px 0 var(--black);
+  color: var(--cta);
+  font-family: Jost;
+  font-size: 24px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+    box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+  transition: 0.25s ease;
+  position: relative;
+}
+
+.ctaa:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 0 0 0 4px var(--black), 10px 10px 0 0 var(--black);
+}
+
+.ctaa:active {
+  transform: translate(0, 0);
+  box-shadow: 0 0 0 4px var(--black), 6px 6px 0 0 var(--black);
+}
 
 
