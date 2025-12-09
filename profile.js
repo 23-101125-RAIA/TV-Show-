@@ -1,8 +1,4 @@
 
-document.getElementById("section9-titlee").innerHTML = "Welcome Back!";
-document.getElementById("section9-username-label").innerHTML = "Username";
-document.getElementById("section9-password-label1").innerHTML = "Password";
-document.getElementById("login-cta").innerHTML = "Login";
 let nav = [
   { text: "Home", link: "index.html" },
   { text: "Characters", link: "characters.html" },

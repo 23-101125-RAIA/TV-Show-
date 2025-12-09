@@ -136,6 +136,7 @@ align-items: center;
 .volume-icon{ width: 98px; height: 58px; background-image: url(img/vol.png); background-repeat: no-repeat; background-position: center; } .volume-icon:hover{ background-image: url(img/voll.png);}
 .search-icon{width: 52px;
     height: auto;
+        margin-top: 15px;
  }
 .cta {
   
@@ -941,6 +942,19 @@ position: relative;
           saturate(5092%) hue-rotate(349deg) brightness(96%) contrast(85%);
 }
 
+.back1{
+    left: 60px;
+    width: 52px;
+    align-self: flex-start;
+    z-index: 2;
+    position: absolute;
+}
+.back1:hover {
+  cursor: pointer;
+  filter: brightness(0) saturate(100%) invert(18%) sepia(55%) 
+          saturate(5092%) hue-rotate(349deg) brightness(96%) contrast(85%);
+}
+
 .section7-redbox {
        border-radius: 21px;
     background: var(--cta);
@@ -1160,7 +1174,7 @@ line-height: normal;
     height:1000px ;
     position: relative;
     margin: 0 auto;
-    background-color: var(--blue);
+    background-color: var(--navy);
     background-image: url(img/bk.png);
     background-repeat: no-repeat;
     background-position: center;
@@ -1170,6 +1184,19 @@ line-height: normal;
     flex-direction: column;
     align-items: center;
 }
+
+.bodyyy{
+    width: 1920px;
+    height:1000px ;
+    position: relative;
+    margin: 0 auto;
+    background-color: var(--blue);
+    background-image: url(img/bk.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow-x: hidden;
+}
+
 .login-section {
 width: 1046px;
 height: 508px;
@@ -1268,3 +1295,8 @@ height: 508px;
   transform: translate(0, 0);
   box-shadow: 0 0 0 3px var(--black), 6px 6px 0 0 var(--black);
 }
+.input-error {
+ 
+    background-color: var(--cta); 
+}
+
