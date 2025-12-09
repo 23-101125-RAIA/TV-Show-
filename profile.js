@@ -41,7 +41,7 @@ window.addEventListener("load", () => {
     document.querySelector("main").style.display = "block"; 
   }, 3000);
 });
-
+document.getElementById("l").innerHTML = "Loading...";
 
 
 
