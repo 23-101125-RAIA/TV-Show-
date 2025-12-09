@@ -8,6 +8,8 @@
     --white:#fff;
     --navy:#0e1c2e;
     --shadow: rgba(0, 0, 0, 0.35);
+    --sh:(0 0 6px rgba(0,0,0,0.15));
+    --shh:7px 10px 4px 0 rgba(0, 0, 0, 0.25);
 }
 a,li{
     list-style-type: none;
@@ -370,23 +372,39 @@ font-weight: 600;
 }
 
 .section3-rec {
-  width: 438px;
-  height: 680px;
-  border-radius: 50px;
-  background: var(--begie);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  padding-top: 150px;
-border: 7px dashed var(--cta);
+    width: 438px;
+    height: 680px;
+    border-radius: 50px;
+    background: var(--begie);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 150px;
+    border: 7px dashed var(--cta);
     box-shadow: 0 0 0 0 var(--black), 13px 13px 0 0 var(--black);
+
+    
+    transition: 
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        filter 0.35s ease;
+    transform-origin: top center;
 }
+
+.section3-rec:hover {
+    transform: translateY(-12px) rotate(-2deg) scale(1.02);
+    box-shadow: 0 0 0 0 var(--black), 20px 20px 0 0 var(--black);
+
+ 
+    filter: drop-shadow(var(--sh));
+}
+
 
 .section3-charecter {
   width: auto;
   height: 328.507px;
-  aspect-ratio: 310/328.51;
+
 }
 
 .section3-charecter1 {
@@ -487,6 +505,7 @@ border: 7px dashed var(--cta);
   position: absolute; 
   top: 0;
   margin: 0 20px ;
+      box-shadow: var(--shh);
 }
 
 .section4-card1 {
@@ -1060,13 +1079,36 @@ position: relative;
   gap: 30px;
 }
 .section9-ghost {
-     width: 329px;
-    height: auto;
-    position: absolute;
-    bottom: 30px;
-    right: 100px;
-     animation: floatUpDown 3s ease-in-out infinite;
+  width: 329px;
+  height: auto;
+  position: absolute;
+  bottom: 30px;
+  right: 100px;
+  animation: floatGlow 3s ease-in-out infinite;
 }
+
+
+@keyframes floatGlow {
+  0% {
+    transform: translateY(0) scale(1);
+    filter: drop-shadow(0 0 0px var(--lblue));
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(-10px) scale(1);
+    filter: drop-shadow(0 0 18px var(--lblue));
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    filter: drop-shadow(0 0 0px var(--lblue));
+    opacity: 1;
+  }
+}
+
+
 .section9-title{
   color: var(--white);
 font-family: "Luckiest Guy";
