@@ -21,7 +21,7 @@ document.getElementById("navlink4").href = nav[3].link;
 document.getElementById("cta").innerHTML = "Log In";
 document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
 
-document.getElementById("t").innerHTML = "CupHead Show";
+document.getElementById("c").innerHTML = "CupHead Show";
 
 if (localStorage.getItem("character")) {
 

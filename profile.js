@@ -18,7 +18,7 @@ document.getElementById("navlink3").href = nav[2].link;
 document.getElementById("navlink4").textContent = nav[3].text;
 document.getElementById("navlink4").href = nav[3].link;
 
-document.getElementById("cta").innerHTML = "Log In";
+document.getElementById("cta").innerHTML = "Log Out";
 document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
 
 document.getElementById("section7-text4").innerHTML = "Raia Yakout";
@@ -54,6 +54,7 @@ window.addEventListener("load", () => {
   }, 3000);
 });
 document.getElementById("l").innerHTML = "Loading...";
+document.getElementById("k").innerHTML = "CupHead Show";
 
 
 

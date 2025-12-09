@@ -11,31 +11,27 @@ document.getElementById("section9-password-label1").innerHTML = "Password";
 document.getElementById("login-cta").innerHTML = "Login";
 document.getElementById("l").innerHTML = "Loading...";
 
+document.getElementById("b").innerHTML = "CupHead Show";
+function login() {
 
-const loginBtn = document.getElementById("login-cta");
-const usernameInput = document.getElementById("login-username");
-const passwordInput = document.getElementById("login-password");
+  let username = document.getElementById("login-username").value;
+  let password = document.getElementById("login-password").value;
+
+ 
+  document.getElementById("login-username").style.border = "none";
+  document.getElementById("login-password").style.border = "none";
+
+  if (username == "raia" && password == "123") {
+
+    window.location = "profile.html";
+
+  } else {
+document.getElementById("login-username").style.background = "var(--cta)";
+document.getElementById("login-password").style.background = "var(--cta)";
 
 
-loginBtn.addEventListener("click", function(event) {
-    event.preventDefault(); 
-    
-    const username = usernameInput.value.trim();
-    const password = passwordInput.value.trim();
-
-   
-    usernameInput.classList.remove("input-error");
-    passwordInput.classList.remove("input-error");
-
-    if (username === "raia" && password === "123") {
-     
-        window.location.href = "profile.html"; 
-    } else {
-    
-        usernameInput.classList.add("input-error");
-        passwordInput.classList.add("input-error");
-    }
-});
+  }
+}
 window.addEventListener("load", () => {
  
   setTimeout(() => {

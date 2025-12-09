@@ -134,9 +134,9 @@ align-items: center;
   filter: brightness(0) saturate(100%) invert(18%) sepia(55%) saturate(5092%) hue-rotate(349deg) brightness(96%) contrast(85%);
 }
 .volume-icon{ width: 98px; height: 58px; background-image: url(img/vol.png); background-repeat: no-repeat; background-position: center; } .volume-icon:hover{ background-image: url(img/voll.png);}
-.search-icon{width: 52px;
+.search-icon{width: 42px;
     height: auto;
-        margin-top: 15px;
+       
  }
 .cta {
   
@@ -513,13 +513,13 @@ font-weight: 600;
 }
 
 .section4-card1 {
-  animation: card1Swap 9s infinite ease-in-out;
+  animation: card1Swap 15s infinite ease-in-out;
 }
 .section4-card2 {
-  animation: card2Swap 9s infinite ease-in-out;
+  animation: card2Swap 15s infinite ease-in-out;
 }
 .section4-card3 {
-  animation: card3Swap 9s infinite ease-in-out;
+  animation: card3Swap 15s infinite ease-in-out;
 }
 @keyframes card1Swap {
   0%, 20%    { left: calc(50% - 513px); }
@@ -867,7 +867,11 @@ line-height: normal;
 width: 497px;
 height: 870px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 45px;
+    flex-direction: column;
+
 }
 .section7-rec1 {
       width: 1105px;
@@ -1356,7 +1360,7 @@ main{
   25%, 75% { border-color: transparent; }
 }
 .title{
-  color: var(--cta);
+  color: var(--lblue);
 font-family: "Luckiest Guy";
 font-size: 30px;
 font-style: normal;
