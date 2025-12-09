@@ -1,7 +1,24 @@
-document.getElementById("navlink1").innerHTML = "Home";
-document.getElementById("navlink2").innerHTML = "Characters";
-document.getElementById("navlink3").innerHTML = "Episodes";
-document.getElementById("navlink4").innerHTML = "Merch";
+
+var nav = [
+  { text: "Home", link: "index.html" },
+  { text: "Characters", link: "characters.html" },
+  { text: "Episodes", link: "episodes.html" },
+  { text: "Merch", link: "merch.html" }
+];
+
+
+document.getElementById("navlink1").textContent = nav[0].text;
+document.getElementById("navlink1").href = nav[0].link;
+
+document.getElementById("navlink2").textContent = nav[1].text;
+document.getElementById("navlink2").href = nav[1].link;
+
+document.getElementById("navlink3").textContent = nav[2].text;
+document.getElementById("navlink3").href = nav[2].link;
+
+document.getElementById("navlink4").textContent = nav[3].text;
+document.getElementById("navlink4").href = nav[3].link;
+
 document.getElementById("cta").innerHTML = "Join Us";
 
 document.getElementById("section1-text").innerHTML = "Step into the colorful, high-energy world of Cuphead, where classic 1930s cartoons come to life with hand-drawn animation";

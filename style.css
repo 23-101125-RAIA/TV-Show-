@@ -134,7 +134,9 @@ align-items: center;
   filter: brightness(0) saturate(100%) invert(18%) sepia(55%) saturate(5092%) hue-rotate(349deg) brightness(96%) contrast(85%);
 }
 .volume-icon{ width: 98px; height: 58px; background-image: url(img/vol.png); background-repeat: no-repeat; background-position: center; } .volume-icon:hover{ background-image: url(img/voll.png);}
-.search-icon{ width: 42px; height: 42px; }
+.search-icon{width: 52px;
+    height: auto;
+ }
 .cta {
   width: 179px;
   height: 52px;
