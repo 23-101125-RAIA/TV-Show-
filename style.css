@@ -1169,6 +1169,11 @@ line-height: normal;
   height: auto;
   border-radius: 200px;
 }
+.div{
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
 .bodyyyy{
     width: 1920px;
     height:1000px ;
@@ -1206,9 +1211,9 @@ height: 508px;
   border-radius: 20px;
   color: var(--white);
   text-align: center;
-  gap: 50px;
+gap: 40px;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     flex-direction: column;
     align-items: center;
     position: relative;
@@ -1257,6 +1262,7 @@ height: 508px;
 .login-img{
   width: 990px;
   position: absolute;
+      bottom: 0px;
 
 
 }
@@ -1348,4 +1354,20 @@ main{
 @keyframes blink-caret {
   0%, 50%, 100% { border-color: var(--white); }
   25%, 75% { border-color: transparent; }
+}
+.title{
+  color: var(--cta);
+font-family: "Luckiest Guy";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.text{
+  color: var(--white);
+font-family: Jost;
+font-size: 24px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
 }
