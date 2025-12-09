@@ -837,6 +837,28 @@ line-height: normal;
 .section7-rec2 {
     width: 1115px;
     height: 433px;
+    overflow: hidden;
+    position: relative;
+}
+
+.section7-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    
+
+
+}
+.section7-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0.2; 
+    pointer-events: none; 
 }
 .section7-rec3 {
     width: 1125px;
