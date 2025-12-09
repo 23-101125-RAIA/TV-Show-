@@ -913,7 +913,7 @@ position: relative;
     font-size: 36px;
     margin-top: 10px;
     margin-bottom: 15px;
-    width: 310px;
+    width: 320px;
     position: relative;
     top: -60px;
     left: 700px;
@@ -963,13 +963,6 @@ position: relative;
     height: 468px;
 }
 
-.section7-ghost {
-    width: 187px;
-    height: 187px;
-        position: absolute;
-    bottom: 0;
-    right: 0;
-}
 
 .section7-star {
     width: 200px;
@@ -1041,4 +1034,45 @@ position: relative;
   font-family: Jost;
   font-size: 20px;
   font-weight: 400;
+}
+.section9{
+      width: 1676px;
+    height: 408px;
+    border-radius: 27px;
+    background: var(--navy);
+    padding:0 100px ;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+position: relative;
+  margin: 0 auto;
+
+  margin-top: 100px;
+  flex-direction: column;
+  gap: 30px;
+}
+.section9-ghost {
+     width: 329px;
+    height: auto;
+    position: absolute;
+    bottom: 40px;
+    right: 100px;
+     animation: floatUpDown 3s ease-in-out infinite;
+}
+.section9-title{
+  color: var(--white);
+font-family: "Luckiest Guy";
+font-size: 40px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.section9-subtitle{
+  color: var(--white);
+
+font-family: Jost;
+font-size: 24px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
 }

@@ -19,26 +19,27 @@ let Section3Characters = [
   {
     name: "MUGMAN",
     img: "img/mug.png",
-    className: "section3-text"
+    className: "section3-text",
+    id: "mugman"
   },
   {
     name: "CUPHEAD",
     img: "img/cupp.png",
-    className: "section3-text1"
+    className: "section3-text1",
+    id: "cuphead"
   },
   {
     name: "CHALICE",
     img1: "img/cherlle.png",
-    className: "section3-text2"
+    className: "section3-text2",
+    id: "chalice"
   }
 ];
 
 let wrapper = document.getElementById("section3-wrapper");
 
 for (let i = 0; i < Section3Characters.length; i++) {
-
   let char = Section3Characters[i];
-
   let imageSource = "";
   let imageClass = "";
 
@@ -46,7 +47,6 @@ for (let i = 0; i < Section3Characters.length; i++) {
     imageSource = char.img;
     imageClass = "section3-charecter";
   }
-
   if (char.img1) {
     imageSource = char.img1;
     imageClass = "section3-charecter1";
@@ -54,17 +54,17 @@ for (let i = 0; i < Section3Characters.length; i++) {
 
   wrapper.innerHTML += `
     <div class="section3-rec" id="section3-rec${i+1}">
-        <img 
-            src="${imageSource}" 
-            class="${imageClass}" 
-            id="section3-img${i+1}"
-        >
-
-        <p class="${char.className}" id="section3-text${i+1}">
-           ${char.name}
-        </p>
+        <img src="${imageSource}" class="${imageClass}" id="section3-img${i+1}">
+        <p class="${char.className}" id="section3-text${i+1}">${char.name}</p>
     </div>
   `;
+}
+
+for (let i = 0; i < Section3Characters.length; i++) {
+  document.getElementById(`section3-rec${i+1}`).onclick = function() {
+    localStorage.setItem("character", Section3Characters[i].id);
+    window.location.href = "character.html";
+  }
 }
 
 
