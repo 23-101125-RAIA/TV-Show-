@@ -800,6 +800,17 @@ line-height: normal;
 }
 
 /* charecter page */
+.bodyy{
+    width: 1920px;
+    height:2000px ;
+    position: relative;
+    margin: 0 auto;
+    background-color: var(--blue);
+    background-image: url(img/bk.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow-x: hidden;
+}
 .section7 {
     width: 1920px;
     padding: 0 100px;
@@ -966,41 +977,68 @@ position: relative;
     bottom: 0;
     right: 0;
 }
-
 .section8{
-  width: 1046px;
-height: 508px;
-border-radius: 27px;
-background: var(--navy);
-padding: 0 100px;
-margin: 0 auto;
+      width: 1676px;
+    height: 508px;
+    border-radius: 27px;
+    background: var(--navy);
+    padding: 30px 330px;
+
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 100px;
 }
-.section8-title{
- color: var(--white);
-font-family: "Luckiest Guy";
-font-size: 60px;
-font-style: normal;
-font-weight: 400;
-line-height: normal; 
+
+
+.section8-title,
+#section8-title{
+  color: var(--white);
+  font-family: "Luckiest Guy";
+  font-size: 60px;
+  font-weight: 400;
+  margin: 30px 0 40px;
 }
-.section8-img{
+
+
+#section8-cards{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.section8-img {
   width: 168px;
-height: 196px;
-aspect-ratio: 6/7;
+  height: 196px;
+  aspect-ratio: 6/7;
+  animation: floatUpDown 3s ease-in-out infinite;
 }
+
+
+@keyframes floatUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); 
+  }
+  100% {
+    transform: translateY(0); 
+  }
+}
+
+
 .section8-text{
-color: var(--white);
-font-family: Jost;
-font-size: 24px;
-font-style: normal;
-font-weight: 600;
-line-height: normal;
+  color: var(--white);
+  font-family: Jost;
+  font-size: 24px;
+  font-weight: 600;
 }
+
+
 .section8-text1{
-color: var(--white);
-font-family: Jost;
-font-size: 24px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
+  color: var(--white);
+  font-family: Jost;
+  font-size: 20px;
+  font-weight: 400;
 }
