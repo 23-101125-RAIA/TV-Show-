@@ -1,4 +1,8 @@
 
+document.getElementById("section9-titlee").innerHTML = "Welcome Back!";
+document.getElementById("section9-username-label").innerHTML = "Username";
+document.getElementById("section9-password-label1").innerHTML = "Password";
+document.getElementById("login-cta").innerHTML = "Login";
 let nav = [
   { text: "Home", link: "index.html" },
   { text: "Characters", link: "characters.html" },
@@ -35,10 +39,6 @@ document.getElementById("section7-text6").innerHTML = `
   <b>Next Goal:</b> Watch all episodes of Season 1
 `;
 
-document.getElementById("t").innerHTML = "CupHead Show";
-document.getElementById("login-title").innerHTML = "Welcome Back!";
-document.getElementById("login-subtitle").innerHTML =
-  "Enter your username and password to continue watching your favorite shows.";
-document.getElementById("login-cta").innerHTML = "Login";
+
 
 
