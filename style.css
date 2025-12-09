@@ -410,9 +410,9 @@ font-weight: 600;
 }
 
 .section3-charecter1 {
-  width: 243px;
+  width: auto;
   height: 334.507px;
-  aspect-ratio: 310/328.51;
+
 }
 
 .section3-text,
@@ -767,17 +767,17 @@ font-weight: 600;
 
 @keyframes radiate {
   0% {
-    filter: drop-shadow(0 0 0px rgba(0, 174, 255, 0.6));
+    filter: drop-shadow(0 0 0px var(--lblue));
     transform: scale(1);
     opacity: 1;
   }
   50% {
-    filter: drop-shadow(0 0 18px rgba(0, 174, 255, 0.9));
+    filter: drop-shadow(0 0 18px var(--lblue));
  
     opacity: 1;
   }
   100% {
-    filter: drop-shadow(0 0 0px rgba(0, 174, 255, 0.6));
+    filter: drop-shadow(0 0 0px var(--lblue));
     transform: scale(1);
     opacity: 1;
   }
