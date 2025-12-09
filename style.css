@@ -1154,5 +1154,16 @@ line-height: normal;
   height: auto;
   border-radius: 200px;
 }
+.bodyyy{
+    width: 1920px;
+    height:1000px ;
+    position: relative;
+    margin: 0 auto;
+    background-color: var(--blue);
+    background-image: url(img/bk.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow-x: hidden;
+}
 
 
