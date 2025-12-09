@@ -153,3 +153,11 @@ document.getElementById("cta1").innerHTML = "Join Now";
 document.getElementById("section6-title").innerHTML = "Still Didn’t  Join Us?";
 document.getElementById("section6-text").innerHTML = "Don’t miss out — jump in <br> before it’s too late!";
 document.getElementById("footer-text").innerHTML = "© 2025 CupHead All rights reserved.";
+
+window.addEventListener("load", () => {
+ 
+  setTimeout(() => {
+    document.getElementById("preloader").style.display = "none"; 
+    document.querySelector("main").style.display = "block"; 
+  }, 3000);
+});
