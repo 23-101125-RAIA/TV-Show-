@@ -841,7 +841,7 @@ line-height: normal;
 
 .section7-rec1 {
       width: 1105px;
-    height: 360px;
+    height: 420px;
 
 }
 
@@ -873,7 +873,7 @@ line-height: normal;
 }
 .section7-rec3 {
     width: 1125px;
-    height: 243px;
+    height: 391px;
       background-color: var(--cta-hover);
 }
 .section7-rec6 {
@@ -902,6 +902,9 @@ position: relative;
 .section7-logo {
   width: 1049px;
     height: auto;
+}
+.back{
+  width: 52px;
 }
 
 .section7-redbox {
