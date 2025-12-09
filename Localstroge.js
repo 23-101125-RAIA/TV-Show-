@@ -19,7 +19,7 @@ let characters = {
     heroImg: "img/hero.png",
     mainImg: "img/cup.png",
     video: "img/v1.mp4",
-    ghost: "img/dieg.png"
+    ghost: "img/dieg.webp"
   },
   mugman: {
     role: "Supportive Brother",
@@ -27,14 +27,14 @@ let characters = {
     traits: ["Careful", "Smart", "Loyal"],
     actor: "Frank Todaro (Original Voice Actor)",
     skills: [
-      { img: "img/a3.png", name: "Parry Chalice Boost", desc: "Gains energy faster" },
-      { img: "img/a2.png", name: "Rapid Spread Shot", desc: "Close-range bursts" },
-      { img: "img/a1.png", name: "Mega Charge Beam", desc: "Long-range blast" }
+      { img: "img/ar1.webp", name: "Parry Chalice Boost", desc: "Gains energy faster" },
+      { img: "img/ar2.webp", name: "Rapid Spread Shot", desc: "Close-range bursts" },
+      { img: "img/ar3.webp", name: "Mega Charge Beam", desc: "Long-range blast" }
     ],
     heroImg: "img/hero2.png",
-    mainImg: "img/mug.png",
+    mainImg: "img/mugg.webp",
     video: "img/v2.mp4",
-    ghost: "img/dieg1.png"
+    ghost: "img/dieg2.webp"
   },
   chalice: {
     role: "Mystical Fighter",
@@ -42,14 +42,14 @@ let characters = {
     traits: ["Agile", "Funny", "Genius"],
     actor: "Grey DeLisle (Original Voice Actor)",
     skills: [
-      { img: "img/a2.png", name: "Spirit Dash", desc: "Invincible dodging" },
-      { img: "img/a1.png", name: "Spectral Beam", desc: "Magic-powered blast" },
-      { img: "img/a3.png", name: "Ghost Parry", desc: "Enhanced parry strike" }
+      { img: "img/art1.webp", name: "Spirit Dash", desc: "Invincible dodging" },
+      { img: "img/art2.webp", name: "Spectral Beam", desc: "Magic-powered blast" },
+      { img: "img/art3.webp", name: "Ghost Parry", desc: "Enhanced parry strike" }
     ],
     heroImg: "img/hero3.png",
-    mainImg: "img/cherlle.png",
+    mainImg: "img/cherlle.webp",
     video: "img/v3.mp4",
-    ghost: "img/dieg2.png"
+    ghost: "img/dieg1.webp"
   }
 };
 
