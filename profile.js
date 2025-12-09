@@ -34,6 +34,14 @@ document.getElementById("section7-text6").innerHTML = `
   <b>Achievements Earned:</b> 5 badges<br><br><br><br>
   <b>Next Goal:</b> Watch all episodes of Season 1
 `;
+window.addEventListener("load", () => {
+ 
+  setTimeout(() => {
+    document.getElementById("preloader").style.display = "none"; 
+    document.querySelector("main").style.display = "block"; 
+  }, 3000);
+});
+
 
 
 

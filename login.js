@@ -9,6 +9,7 @@ document.getElementById("section9-titlee").innerHTML = "Welcome Back!";
 document.getElementById("section9-username-label").innerHTML = "Username";
 document.getElementById("section9-password-label1").innerHTML = "Password";
 document.getElementById("login-cta").innerHTML = "Login";
+document.getElementById("l").innerHTML = "Loading...";
 
 
 const loginBtn = document.getElementById("login-cta");
@@ -35,3 +36,11 @@ loginBtn.addEventListener("click", function(event) {
         passwordInput.classList.add("input-error");
     }
 });
+window.addEventListener("load", () => {
+ 
+  setTimeout(() => {
+    document.getElementById("preloader").style.display = "none"; 
+    document.querySelector("main").style.display = "block"; 
+  }, 3000);
+});
+

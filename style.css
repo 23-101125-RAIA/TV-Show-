@@ -1325,26 +1325,26 @@ main{
 .load-text {
   color: var(--white);
   font-family: "Luckiest Guy";
-  font-size: 161.612px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-
+  font-size: 90px;
+  
+ 
+  width: 0;
+  max-width: fit-content; 
+  
   overflow: hidden;                 
   border-right: 0.15em solid var(--white); 
   white-space: nowrap;
-  width: 0;                          
-  animation: typing 3s steps(10, end) infinite, blink-caret 0.75s step-end infinite;
+  
+ 
+  animation: typing 3s linear infinite alternate, blink-caret 0.75s step-end infinite;
 }
-
 
 @keyframes typing {
   0% { width: 0; }
+
   70% { width: 100%; } 
   100% { width: 100%; } 
 }
-
-
 @keyframes blink-caret {
   0%, 50%, 100% { border-color: var(--white); }
   25%, 75% { border-color: transparent; }

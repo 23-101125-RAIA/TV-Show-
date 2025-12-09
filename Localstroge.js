@@ -63,3 +63,10 @@ if (localStorage.getItem("character")) {
   document.querySelector(".section7-video").src = data.video;
   document.querySelector(".section9-ghost").src = data.ghost;
 }
+window.addEventListener("load", () => {
+ 
+  setTimeout(() => {
+    document.getElementById("preloader").style.display = "none"; 
+    document.querySelector("main").style.display = "block"; 
+  }, 3000);
+});
