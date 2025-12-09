@@ -384,7 +384,7 @@ border: 7px dashed var(--cta);
 }
 
 .section3-charecter {
-  width: 320px;
+  width: auto;
   height: 328.507px;
   aspect-ratio: 310/328.51;
 }
@@ -1045,7 +1045,7 @@ position: relative;
 }
 .section9{
       width: 1676px;
-    height: 408px;
+    height: 428px;
     border-radius: 27px;
     background: var(--navy);
     padding:0 100px ;
