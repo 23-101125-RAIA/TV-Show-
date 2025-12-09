@@ -864,6 +864,8 @@ line-height: normal;
 .section7-rec7{
 width: 497px;
 height: 870px;
+    display: flex;
+    align-items: center;
 }
 .section7-rec1 {
       width: 1105px;
@@ -964,6 +966,13 @@ position: relative;
     font-size: 18px;
     font-weight: 500;
 }
+.section7-text3 {
+    color: var(--white);
+    font-family: Jost;
+    font-size: 18px;
+    font-weight: 400;
+}
+
 
 .section7-title,
 .section7-title1,

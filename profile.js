@@ -35,3 +35,5 @@ document.getElementById("section7-text6").innerHTML = `
   <b>Next Goal:</b> Watch all episodes of Season 1
 `;
 
+document.getElementById("t").innerHTML = "CupHead Show";
+
