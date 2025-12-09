@@ -18,7 +18,7 @@ document.getElementById("navlink3").href = nav[2].link;
 document.getElementById("navlink4").textContent = nav[3].text;
 document.getElementById("navlink4").href = nav[3].link;
 
-document.getElementById("cta").innerHTML = "Join Us";
+document.getElementById("cta").innerHTML = "Log In";
 
 document.getElementById("section1-text").innerHTML =
   "Step into the colorful, high-energy world of Cuphead, where classic 1930s cartoons come to life with hand-drawn animation";

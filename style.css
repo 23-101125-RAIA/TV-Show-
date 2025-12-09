@@ -854,12 +854,17 @@ line-height: normal;
 .section7-rec3,
 .section7-rec4,
 .section7-rec6,
+.section7-rec7,
 .section7-rec5 {
     border-radius: 27px;
     background: var(--navy);
     padding: 30px;
 }
 
+.section7-rec7{
+width: 497px;
+height: 870px;
+}
 .section7-rec1 {
       width: 1105px;
     height: 420px;
@@ -1128,3 +1133,17 @@ font-style: normal;
 font-weight: 500;
 line-height: normal;
 }
+.rec{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+}
+.pro{
+  width: 180px;
+  height: auto;
+  border-radius: 200px;
+}
+
+
