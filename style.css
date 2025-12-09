@@ -1299,4 +1299,50 @@ height: 508px;
  
     background-color: var(--cta); 
 }
+.load-text {
+  color: var(--white);
+  font-family: "Luckiest Guy";
+  font-size: 161.612px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+  overflow: hidden;           
+  border-right: 0.15em solid var(--white); 
+  white-space: nowrap;        
+  width: 0;                   
+  animation: typing 4s steps(40, end) infinite, blink-caret 0.75s step-end infinite;
+}
+
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+
+@keyframes blink-caret {
+  0%, 50%, 100% { border-color: var(--white); }
+  25%, 75% { border-color: transparent; }
+}
+
+.load{
+      width: 1920px;
+    height:1000px ;
+    position: relative;
+    margin: 0 auto;
+    background-color: var(--navy);
+    background-image: url(img/bk.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow-x: hidden;
+        display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.load-img{
+  width: 500px;
+}
+
 
