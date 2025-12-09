@@ -800,96 +800,147 @@ line-height: normal;
 }
 
 /* charecter page */
-.section7{
- width: 1920px;
-    height: auto;
-    
-    margin: 0 auto;
+.section7 {
+    width: 1920px;
     padding: 0 100px;
-  
+    margin: 0 auto;
     display: flex;
     justify-content: center;
+    gap: 40px;
+    padding-top: 270px;
+}
+
+.section7-left,
+.section7-right {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section7-rec1,
+.section7-rec2,
+.section7-rec3,
+.section7-rec4,
+.section7-rec6,
+.section7-rec5 {
+    border-radius: 27px;
+    background: var(--navy);
+    padding: 30px;
+}
+
+.section7-rec1 {
+      width: 1105px;
+    height: 360px;
+
+}
+
+.section7-rec2 {
+    width: 1115px;
+    height: 433px;
+}
+.section7-rec3 {
+    width: 1125px;
+    height: 243px;
+      background-color: var(--cta-hover);
+}
+.section7-rec6 {
+     width: 497px;
+    height: 170px;
+    justify-content: center;
+    display: flex;
     align-items: center;
+    background-color: var(--cta-hover);
+}
+
+.section7-rec4 {
+width: 497px;
+height: 500px;
+  justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.section7-rec5 {
+width: 497px;
+height: 380px;
+position: relative;
+}
+
+.section7-logo {
+  width: 1049px;
+    height: auto;
+}
+
+.section7-redbox {
+       border-radius: 21px;
+    background: var(--cta);
+    color: var(--white);
+    padding: 15px 25px;
+    font-family: "Germania One";
+    font-size: 36px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    width: 310px;
     position: relative;
-    
+    top: -60px;
+    left: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
-.section7-rec1{
-  width: 535px;
-height: 329px;
-border-radius: 27px;
-background: var(--navy);
+
+.section7-text,
+.section7-text1,
+.section7-text2 {
+    color: var(--white);
+    font-family: Jost;
+    font-size: 18px;
+    font-weight: 500;
 }
-.section7-rec2{
-width: 535px;
-height: 176px;
-border-radius: 27px;
-background: var(--navy);
-}
-.section7-rec3{
-width: 497px;
-height: 546px;
-border-radius: 27px;
-background: var(--navy);
-}
-.section7-rec4{
-width: 497px;
-height: 433px;
-border-radius: 27px;
-background: var(--navy);
-}
-.section7-logo{
-width: 469px;
-height: 114px;
-aspect-ratio: 469/114;
-}
-.section7-redbox{
-width: 469px;
-height: 114px;
-aspect-ratio: 469/114;
-border-radius: 21px;
-border: 1px solid var(--black);
-background: var(--cta);
-width: auto;
-height: 61px;
-padding: 30px;
-color:  var(--white);
-font-family: "Germania One";
-font-size: 36px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-}
-.section7-text{
-color: var(--white);
-font-family: Jost;
-font-size: 18px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;
+
+.section7-title,
+.section7-title1,
+.section7-title2 {
+    color: var(--cta);
+    font-family: "Luckiest Guy";
+    font-size: 32px;
+    margin-bottom: 10px;
 }
 .section7-title{
-color: var(--cta);
-font-family: "Luckiest Guy";
-font-size: 32px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-}
-.section7-star{
-width: 200px;
-height: auto;
-}
-.section7-ghost{
-width: 187px;
-height: 187px;
-aspect-ratio: 1/1;
-}
-.section7-charter{
-width: 317px;
-height: 468px;
-aspect-ratio: 317/468;
+  color: var(--white);
 }
 
+.section7-traits {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+ justify-content: center;
+ align-items: center;
+ padding: 30px;
+}
 
+.section7-traits span {
+    color: var(--white);
+    font-family: Jost;
+    font-size: 18px;
+}
 
+.section7-charter {
+    width: 317px;
+    height: 468px;
+}
 
+.section7-ghost {
+    width: 187px;
+    height: 187px;
+        position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.section7-star {
+    width: 200px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
