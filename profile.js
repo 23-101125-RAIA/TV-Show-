@@ -36,4 +36,9 @@ document.getElementById("section7-text6").innerHTML = `
 `;
 
 document.getElementById("t").innerHTML = "CupHead Show";
+document.getElementById("login-title").innerHTML = "Welcome Back!";
+document.getElementById("login-subtitle").innerHTML =
+  "Enter your username and password to continue watching your favorite shows.";
+document.getElementById("login-cta").innerHTML = "Login";
+
 
